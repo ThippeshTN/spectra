@@ -72,6 +72,12 @@ private:
 
     VkPhysicalDevice m_physicalDevice = VK_NULL_HANDLE;
 
+
+//Logical Device
+    void createLogicalDevice();
+    VkDevice m_LogicalDevice;
+    VkQueue m_graphicsQueue;
+
 };
 
 #endif // CONTEXT_WINDOW_H
