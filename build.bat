@@ -1,5 +1,5 @@
-rm build
-mkdir build
+@REM  rm -rf build bin
+mkdir build bin
 cd build
 cmake ..
 cmake --build . --config Debug 

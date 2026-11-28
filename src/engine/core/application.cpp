@@ -1,8 +1,13 @@
 #include <iostream>
+#include "window.h"
 
 int main()
 {
-    std::cout << "Hello World..!!" << std::endl;
+    Window window(1280, 780, "sprecta");
 
-    return 0;
+    while(true)
+    {
+
+    }
+
 }
